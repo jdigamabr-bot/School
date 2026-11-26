@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School Portal Pro | Admission</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand">SCHOOL <span>PORTAL PRO</span></div><nav><a href="#home">Home</a><a href="#admission">Admission</a><a href="admin.html">Admin</a></nav></header>
+<main>
+<section class="hero" id="home"><div><p class="eyebrow">ADMISSIONS OPEN</p><h1>Start your child's<br><em>bright future.</em></h1><p class="muted">Submit an online admission application securely and track your application reference.</p><a class="btn" href="#admission">Apply for Admission</a></div><div class="hero-card"><div class="cap">✦</div><h3>Learn · Grow · Succeed</h3><p>Student-first education, every step of the way.</p></div></section>
+<section class="section" id="admission"><div class="section-head"><p class="eyebrow">ONLINE APPLICATION</p><h2>Student Admission Form</h2><p class="muted">Fields marked * are required.</p></div>
+<form id="admissionForm" class="panel">
+<h3>01 · Student Information</h3><div class="grid">
+<label>Student full name *<input name="student_name" required maxlength="100"></label>
+<label>Date of birth *<input name="dob" type="date" required></label>
+<label>Gender<select name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></label>
+<label>Applying for class *<select name="class_applied" required><option value="">Select class</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+</div>
+<h3>02 · Parent / Guardian</h3><div class="grid">
+<label>Parent / guardian name *<input name="guardian_name" required maxlength="100"></label>
+<label>Mobile number *<input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required></label>
+<label>Email<input name="email" type="email" maxlength="150"></label>
+<label>Relationship<input name="relationship" maxlength="40"></label>
+</div>
+<h3>03 · Address & Previous School</h3><div class="grid">
+<label class="wide">Full address *<textarea name="address" required maxlength="500"></textarea></label>
+<label>Village / City<input name="city" maxlength="100"></label>
+<label>District<input name="district" maxlength="100"></label>
+<label>State<input name="state" value="Karnataka" maxlength="100"></label>
+<label>Previous school<input name="previous_school" maxlength="150"></label>
+</div>
+<p class="notice">For privacy, this starter form does not collect Aadhaar numbers or sensitive identity documents. Add such fields only if the school has an approved lawful process and secure storage.</p>
+<label class="check"><input type="checkbox" required> I confirm the information is accurate and consent to the school contacting me about this application.</label>
+<button class="btn" type="submit" id="submitBtn">Submit Admission Application</button><p id="formMsg" role="status"></p>
+</form>
+</section>
+<section class="section payment" id="payment"><p class="eyebrow">APPLICATION FEE</p><h2>Payment instructions</h2><p class="muted">The school must confirm the official fee amount before publishing this page.</p><div class="panel"><p><b>UPI ID:</b> <span id="upiText">7892086028-2@axl</span></p><label>Fee amount (INR)<input id="feeAmount" type="number" min="1" max="100000" value="500"></label><button class="btn secondary" id="payBtn" type="button">Open UPI app</button><p class="notice">After paying, submit the UTR/reference number to the school through its approved process. This page cannot verify a payment automatically. Do not treat a screenshot or UTR as proof of cleared funds.</p></div></section>
+</main><footer>© <span id="year"></span> School Portal Pro · Replace with the school's verified name and contact details.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="../backend/supabase-config.js"></script><script src="script.js"></script>
+</body></html>
